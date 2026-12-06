@@ -7,8 +7,7 @@ application:
   upstreams:
     - location: /
       backend: http://jisuxiang:3000/
-
 services:
   jisuxiang:
-    # upstream: star7th/jisuxiang:latest@sha256:83ca41ff730d70b6f847a1f616b45e2c9960c4426b1ebfc7ce331a772123195a
-    image: docker.1ms.run/star7th/jisuxiang:latest@sha256:83ca41ff730d70b6f847a1f616b45e2c9960c4426b1ebfc7ce331a772123195a
+    # upstream: star7th/jisuxiang:latest@sha256:8ade8d3ea0946190503e9f354b65f2f1fde2cda3c723d021e86c72dc02d69c77
+    image: docker.1ms.run/star7th/jisuxiang:latest@sha256:8ade8d3ea0946190503e9f354b65f2f1fde2cda3c723d021e86c72dc02d69c77
