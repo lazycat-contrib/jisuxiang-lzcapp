@@ -9,5 +9,5 @@ application:
       backend: http://jisuxiang:3000/
 services:
   jisuxiang:
-    # upstream: star7th/jisuxiang:latest@sha256:8053293caaec5c0be85d668a479074f0e3499c4b0f607dcfa36a0f5699aba067
-    image: docker.1ms.run/star7th/jisuxiang:latest@sha256:8053293caaec5c0be85d668a479074f0e3499c4b0f607dcfa36a0f5699aba067
+    # upstream: star7th/jisuxiang:latest@sha256:630759a4a95f4d9e97d5557d5a4ff621703df3b13e922205a913ceb23f45f50f
+    image: docker.1ms.run/star7th/jisuxiang:latest@sha256:630759a4a95f4d9e97d5557d5a4ff621703df3b13e922205a913ceb23f45f50f
